@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thamarai Kannan P — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div class="prog-wrap"><div class="prog-bar" id="progBar"></div></div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <a href="#home" class="nav-brand">
+      <div class="nav-badge">TK</div>
+      Thamarai Kannan P
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"       class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact" class="nav-hire">Hire Me</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mob-menu" id="mobMenu">
+    <a href="#home"       onclick="closeMenu()">Home</a>
+    <a href="#about"      onclick="closeMenu()">About</a>
+    <a href="#projects"   onclick="closeMenu()">Projects</a>
+    <a href="#experience" onclick="closeMenu()">Experience</a>
+    <a href="#contact"    onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-left">
+      <div class="hero-tag"><span class="tag-dot"></span>Available for Opportunities</div>
+      <h1>Building the<br><span class="grad-text">Web of</span><br>Tomorrow</h1>
+      <div class="hero-role">Thamarai Kannan P · B.Tech IT · CodSoft Intern</div>
+      <p class="hero-desc">3rd year Information Technology student at Sri Sairam Institute of Technology, Chennai. Passionate about crafting clean, responsive and compelling web experiences.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-acc">View Projects →</a>
+        <a href="#contact"  class="btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-n">5+</div><div class="stat-l">Projects Built</div></div>
+        <div><div class="stat-n">3rd</div><div class="stat-l">Year B.Tech IT</div></div>
+        <div><div class="stat-n">4+</div><div class="stat-l">Technologies</div></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <!-- Replace the src with your actual photo path -->
+      <img class="hero-photo" src="photo.jpeg" alt="Thamarai Kannan P"
+           onerror="this.style.display='none'; document.querySelector('.photo-fallback').style.display='flex'"/>
+      <div class="photo-fallback" style="display:none">
+        <div class="avatar-initials">TK</div>
+        <div class="avatar-name">Thamarai Kannan P</div>
+        <div class="avatar-role">B.Tech IT</div>
+      </div>
+      <div class="hero-badge-card">
+        <div class="hb-num">2025</div>
+        <div class="hb-lbl">CodSoft Intern</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="fade-up">
+        <div class="sec-label">About Me</div>
+        <h2 class="sec-h">Passion Meets<br>Precision.</h2>
+        <p class="about-text">I'm Thamarai Kannan P — a dedicated B.Tech Information Technology student at Sri Sairam Institute of Technology, Chennai. I thrive at the intersection of logic and creativity, transforming complex ideas into clean, intuitive web experiences.</p>
+        <p class="about-text">With real-world internship experience and hands-on project building, I've developed strong foundations in front-end development, responsive design, and API integration.</p>
+        <div class="info-grid">
+          <div class="info-cell"><div class="info-key">Institution</div><div class="info-val">Sri Sairam Institute of Technology</div></div>
+          <div class="info-cell"><div class="info-key">Degree</div><div class="info-val">B.Tech Information Technology</div></div>
+          <div class="info-cell"><div class="info-key">Year &amp; Batch</div><div class="info-val">3rd Year · 2023–2027</div></div>
+          <div class="info-cell"><div class="info-key">Location</div><div class="info-val">Chennai, Tamil Nadu, India</div></div>
+        </div>
+      </div>
+      <div class="fade-up">
+        <div class="skills-head">Technical Skills</div>
+        <div id="skillsEl">
+          <div class="sk-item"><div class="sk-row"><span class="sk-name">HTML &amp; CSS3</span><span class="sk-pct">92%</span></div><div class="sk-track"><div class="sk-fill" data-w="92%"></div></div></div>
+          <div class="sk-item"><div class="sk-row"><span class="sk-name">JavaScript ES6+</span><span class="sk-pct">82%</span></div><div class="sk-track"><div class="sk-fill" data-w="82%"></div></div></div>
+          <div class="sk-item"><div class="sk-row"><span class="sk-name">Responsive Design</span><span class="sk-pct">88%</span></div><div class="sk-track"><div class="sk-fill" data-w="88%"></div></div></div>
+          <div class="sk-item"><div class="sk-row"><span class="sk-name">REST APIs &amp; JSON</span><span class="sk-pct">75%</span></div><div class="sk-track"><div class="sk-fill" data-w="75%"></div></div></div>
+          <div class="sk-item"><div class="sk-row"><span class="sk-name">React.js</span><span class="sk-pct">60%</span></div><div class="sk-track"><div class="sk-fill" data-w="60%"></div></div></div>
+          <div class="sk-item"><div class="sk-row"><span class="sk-name">Git &amp; GitHub</span><span class="sk-pct">80%</span></div><div class="sk-track"><div class="sk-fill" data-w="80%"></div></div></div>
+        </div>
+        <div class="tl">
+          <div class="tl-row"><div class="tl-yr">2023–2027</div><div><div class="tl-t">B.Tech Information Technology</div><div class="tl-org">Sri Sairam Institute of Technology, Chennai</div></div></div>
+          <div class="tl-row"><div class="tl-yr">2024</div><div><div class="tl-t">Web Developer Intern</div><div class="tl-org">CodSoft — Remote</div></div></div>
+          <div class="tl-row"><div class="tl-yr">2023</div><div><div class="tl-t">Frontend Development</div><div class="tl-org">Self-directed Projects</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="proj-hdr fade-up">
+      <div><div class="sec-label">My Work</div><h2 class="sec-h" style="margin-bottom:0">Featured Projects</h2></div>
+      <p class="proj-sub">5 projects built during the CodSoft internship showcasing real web skills.</p>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-card fade-up"><div class="proj-thumb c1"><span>🧭</span><span class="pnum">01</span></div><div class="proj-body"><div class="ptags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div><div class="proj-title">Smart Navigation</div><div class="proj-desc">Scroll-aware navbar with glass effect, active detection, progress bar &amp; mobile menu.</div></div></div>
+      <div class="proj-card fade-up"><div class="proj-thumb c2"><span>⏱</span><span class="pnum">02</span></div><div class="proj-body"><div class="ptags"><span class="ptag">JS</span><span class="ptag">SVG</span></div><div class="proj-title">Stopwatch App</div><div class="proj-desc">Precision stopwatch with SVG ring, lap recording and best/worst lap highlighting.</div></div></div>
+      <div class="proj-card fade-up"><div class="proj-thumb c3"><span>🎮</span><span class="pnum">03</span></div><div class="proj-body"><div class="ptags"><span class="ptag">JS</span><span class="ptag">AI</span></div><div class="proj-title">Tic-Tac-Toe</div><div class="proj-desc">2-player and unbeatable AI using Minimax algorithm with score tracking.</div></div></div>
+      <div class="proj-card fade-up"><div class="proj-thumb c4"><span>🖥</span><span class="pnum">04</span></div><div class="proj-body"><div class="ptags"><span class="ptag">Portfolio</span><span class="ptag">Responsive</span></div><div class="proj-title">Portfolio Website</div><div class="proj-desc">This portfolio — fully responsive with dark theme, skills, projects and contact.</div></div></div>
+      <div class="proj-card fade-up"><div class="proj-thumb c5"><span>🌤</span><span class="pnum">05</span></div><div class="proj-body"><div class="ptags"><span class="ptag">API</span><span class="ptag">Fetch</span></div><div class="proj-title">Weather Dashboard</div><div class="proj-desc">Real-time weather via OpenWeatherMap API — search any city worldwide.</div></div></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="sec-label fade-up">Experience</div>
+    <h2 class="sec-h fade-up">Education &amp; Work</h2>
+    <div class="exp-list">
+      <div class="exp-row fade-up">
+        <div><div class="exp-yr">2024 — Present</div><div class="exp-co">CodSoft</div></div>
+        <div><div class="exp-role">Web Developer Intern</div><p class="exp-body">Completed 5 production-quality web development projects — interactive navigation, stopwatch, Tic-Tac-Toe with AI, personal portfolio, and live weather dashboard with API integration.</p><span class="exp-pill"><span class="pill-dot"></span>Currently Active</span></div>
+      </div>
+      <div class="exp-row fade-up">
+        <div><div class="exp-yr">2023 — 2027</div><div class="exp-co">Sri Sairam Institute of Technology</div></div>
+        <div><div class="exp-role">B.Tech Information Technology</div><p class="exp-body">3rd year student with strong foundation in data structures, algorithms, web technologies, computer networks and software engineering principles.</p></div>
+      </div>
+      <div class="exp-row fade-up">
+        <div><div class="exp-yr">2023</div><div class="exp-co">Self-Directed</div></div>
+        <div><div class="exp-role">Frontend Development Practice</div><p class="exp-body">Built multiple independent projects to master HTML5, CSS3, responsive design and vanilla JavaScript with focus on clean code and modern UI/UX.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="sec-label fade-up">Contact</div>
+    <h2 class="sec-h fade-up">Let's Work Together</h2>
+    <div class="contact-wrap">
+      <div class="fade-up">
+        <p class="c-intro">Open to internships, freelance projects, and collaborations. Looking for a dedicated developer who delivers clean, responsive code? Let's connect.</p>
+        <div class="c-links">
+          <a href="mailto:kannan915923@gmail.com" class="c-link"><div class="c-ico">✉</div><div><div class="c-lbl">Email</div>kannan915923@gmail.com</div></a>
+          <a href="https://www.linkedin.com/in/thamarai-kannan-8aa68a294" target="_blank" class="c-link"><div class="c-ico" style="font-size:0.8rem;font-weight:800">in</div><div><div class="c-lbl">LinkedIn</div>linkedin.com/in/thamarai-kannan-8aa68a294</div></a>
+          <div class="c-link"><div class="c-ico">📍</div><div><div class="c-lbl">Location</div>Chennai, Tamil Nadu, India</div></div>
+        </div>
+      </div>
+      <form class="c-form fade-up" id="contactForm">
+        <div class="f-row">
+          <div class="f-grp"><label class="f-lbl">First Name</label><input class="f-inp" placeholder="Thamarai"></div>
+          <div class="f-grp"><label class="f-lbl">Last Name</label><input class="f-inp" placeholder="Kannan"></div>
+        </div>
+        <div class="f-grp"><label class="f-lbl">Email</label><input class="f-inp" type="email" placeholder="kannan915923@gmail.com"></div>
+        <div class="f-grp"><label class="f-lbl">Subject</label><input class="f-inp" placeholder="Internship / Project / Collaboration"></div>
+        <div class="f-grp"><label class="f-lbl">Message</label><textarea class="f-inp" placeholder="Tell me about your opportunity..."></textarea></div>
+        <button type="submit" class="f-btn">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div>© 2024 <strong>Thamarai Kannan P</strong> · Sri Sairam Institute of Technology · B.Tech IT (2023–2027)</div>
+    <div>CodSoft Web Development Internship — All 5 Tasks ✓</div>
+  </footer>
+
+  <button class="back-top" id="backTop">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
